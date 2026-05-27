@@ -1,0 +1,12 @@
+README.md
+setup.py
+la_pdf/__init__.py
+la_pdf/la_pdf.py
+la_pdf/static/html/studio_view.html
+la_pdf/static/js/studio_view.js
+la_pdf_xblock.egg-info/PKG-INFO
+la_pdf_xblock.egg-info/SOURCES.txt
+la_pdf_xblock.egg-info/dependency_links.txt
+la_pdf_xblock.egg-info/entry_points.txt
+la_pdf_xblock.egg-info/requires.txt
+la_pdf_xblock.egg-info/top_level.txt

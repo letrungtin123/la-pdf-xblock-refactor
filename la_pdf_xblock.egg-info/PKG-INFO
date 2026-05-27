@@ -1,0 +1,5 @@
+Metadata-Version: 2.1
+Name: la-pdf-xblock
+Version: 0.1.0
+Summary: L&A PDF Embed XBlock — Nhúng tài liệu PDF (Google Drive public link) vào bài học.
+Requires-Dist: XBlock
